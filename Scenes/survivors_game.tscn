@@ -1,0 +1,173 @@
+[gd_scene load_steps=8 format=3 uid="uid://bo17knl3u02wy"]
+
+[ext_resource type="PackedScene" uid="uid://bnmyf7gtjd6fy" path="res://Scenes/player.tscn" id="1_3cish"]
+[ext_resource type="Script" uid="uid://c2rwxsb1e3c3t" path="res://Scripts/survivors_game.gd" id="1_qqaft"]
+[ext_resource type="PackedScene" uid="uid://c4lflamvd4xys" path="res://Scenes/pine_tree.tscn" id="2_y3pti"]
+[ext_resource type="PackedScene" uid="uid://bulry22iwg1x5" path="res://Scenes/box.tscn" id="4_qqaft"]
+[ext_resource type="PackedScene" uid="uid://bp2apaql6vo2b" path="res://Scenes/game_over.tscn" id="5_eua6o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l26od"]
+size = Vector2(229.72, 360.598)
+
+[sub_resource type="Curve2D" id="Curve2D_7jj1j"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -126, -131, 0, 0, 0, 0, 2104.08, -132.189, 0, 0, 0, 0, 2111.82, 1298.33, 0, 0, 0, 0, -138.933, 1288.65, 0, 0, 0, 0, -126, -131)
+}
+point_count = 5
+
+[node name="Game" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_qqaft")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -30
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = -30.0
+offset_top = -36.0
+offset_right = 1952.0
+offset_bottom = 1122.0
+color = Color(0.918097, 0.967104, 0.9779, 1)
+
+[node name="Player" parent="." instance=ExtResource("1_3cish")]
+position = Vector2(948, 561)
+
+[node name="Trees" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="PineTree" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(681, 559)
+
+[node name="PineTree2" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(619, 592)
+
+[node name="PineTree3" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(229, 312)
+
+[node name="PineTree4" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(563, 256)
+
+[node name="PineTree5" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(1443, 358)
+
+[node name="PineTree6" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(1342, 808)
+
+[node name="PineTree7" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(382, 952)
+
+[node name="PineTree8" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(1408, 855)
+
+[node name="PineTree9" parent="Trees" instance=ExtResource("2_y3pti")]
+position = Vector2(1342, 945)
+
+[node name="Box" parent="Trees" instance=ExtResource("4_qqaft")]
+
+[node name="Box2" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(-56, 39)
+
+[node name="Box3" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(177, 554)
+
+[node name="Box4" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(860, 898)
+
+[node name="Box5" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(1672, 623)
+
+[node name="Box9" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(1670, 144)
+
+[node name="Box6" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(1843, 1147)
+
+[node name="Box7" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(1926, 1108)
+
+[node name="Box8" parent="Trees" instance=ExtResource("4_qqaft")]
+position = Vector2(1803, 1046)
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.75
+autostart = true
+
+[node name="Arena" type="StaticBody2D" parent="."]
+z_index = -20
+
+[node name="Polygon2D" type="Polygon2D" parent="Arena"]
+position = Vector2(1234.56, 2956.72)
+scale = Vector2(6.00492, 14.293)
+color = Color(0.770341, 0.905142, 0.96868, 1)
+polygon = PackedVector2Array(-256, -296, -520, -296, -520, -40, -256, -40)
+uv = PackedVector2Array(-272, -312, -520, -296, -512, 104, -272, 64)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Arena"]
+position = Vector2(5340, 2956.72)
+scale = Vector2(6.00492, 14.293)
+color = Color(0.770341, 0.905142, 0.96868, 1)
+polygon = PackedVector2Array(-256, -296, -520, -296, -520, -40, -256, -40)
+uv = PackedVector2Array(-272, -312, -520, -296, -512, 104, -272, 64)
+
+[node name="Polygon2D3" type="Polygon2D" parent="Arena"]
+position = Vector2(5718.81, 2544.92)
+scale = Vector2(12.468, 3.94812)
+color = Color(0.770341, 0.905142, 0.96868, 1)
+polygon = PackedVector2Array(-256, -296, -520, -296, -520, -40, -256, -40)
+uv = PackedVector2Array(-272, -312, -520, -296, -512, 104, -272, 64)
+
+[node name="Polygon2D4" type="Polygon2D" parent="Arena"]
+position = Vector2(5726, -106)
+scale = Vector2(12.468, 3.94812)
+color = Color(0.770341, 0.905142, 0.96868, 1)
+polygon = PackedVector2Array(-256, -296, -520, -296, -520, -40, -256, -40)
+uv = PackedVector2Array(-272, -312, -520, -296, -512, 104, -272, 64)
+
+[node name="Polygon2D5" type="Polygon2D" parent="Arena"]
+position = Vector2(4659, -249.562)
+scale = Vector2(9.54167, 0.194046)
+color = Color(0.586218, 0.764173, 0.848768, 1)
+polygon = PackedVector2Array(-256, -296, -520, -296, -520, -40, -514.452, -40, -256, -40)
+uv = PackedVector2Array(-272, -312, -520, -296, -512, 104, -272, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Arena"]
+position = Vector2(-354.747, 531.745)
+scale = Vector2(0.40118, 7.20217)
+shape = SubResource("RectangleShape2D_l26od")
+debug_color = Color(0, 0.595, 0.7, 0.113725)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Arena"]
+position = Vector2(2269, 542)
+scale = Vector2(0.40118, 7.20217)
+shape = SubResource("RectangleShape2D_l26od")
+debug_color = Color(0, 0.595, 0.7, 0.113725)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Arena"]
+position = Vector2(968, -317)
+rotation = 1.56669
+scale = Vector2(0.40118, 7.20217)
+shape = SubResource("RectangleShape2D_l26od")
+debug_color = Color(0, 0.595, 0.7, 0.113725)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Arena"]
+position = Vector2(968, 1433)
+rotation = 1.56669
+scale = Vector2(0.40118, 7.20217)
+shape = SubResource("RectangleShape2D_l26od")
+debug_color = Color(0, 0.595, 0.7, 0.113725)
+
+[node name="Spawner" type="Path2D" parent="."]
+position = Vector2(-71.24, -40.516)
+scale = Vector2(1.03477, 1.03249)
+curve = SubResource("Curve2D_7jj1j")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Spawner"]
+unique_name_in_owner = true
+position = Vector2(-126, -131)
+rotation = -0.000533163
+
+[node name="GameOver" parent="." instance=ExtResource("5_eua6o")]
+
+[connection signal="health_depleted" from="Player" to="." method="_on_player_health_depleted"]
+[connection signal="mouse_entered" from="Trees/Box9" to="." method="_on_box_9_mouse_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
