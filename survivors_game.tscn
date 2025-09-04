@@ -35,7 +35,7 @@ curve = SubResource("Curve2D_7jj1j")
 [node name="PathFollow2D" type="PathFollow2D" parent="Player/Path2D"]
 unique_name_in_owner = true
 position = Vector2(-126, -131)
-rotation = -0.000533079
+rotation = -0.000533163
 
 [node name="PineTree" parent="." instance=ExtResource("2_y3pti")]
 position = Vector2(681, 559)
